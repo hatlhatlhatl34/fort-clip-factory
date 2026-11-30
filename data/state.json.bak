@@ -2814,7 +2814,8 @@
   "cUbe2nmJNCI",
   "j8GsELPU2eI",
   "oYkW5BeO2sM",
-  "ao:cooking-justin-and-amitty-on-fortnite"
+  "ao:cooking-justin-and-amitty-on-fortnite",
+  "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni"
  ],
  "query_cursor": 6,
  "quota": {
@@ -5838,6 +5839,37 @@
     "source_channel": "archive.org mirror",
     "clip_start": 73.0,
     "clip_dur": 47.0
+   },
+   {
+    "slot": "2026-11-30T13:00:00+02:00",
+    "file": "short_20261130_1300.mp4",
+    "n": 195,
+    "meta": {
+     "title": "This Fortnite creative map hides a secret nobody found 👀",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 195
+    },
+    "source_id": "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
+    "source_title": "20261107 PangiAlt GETTING PIRATE TOKEN ON FORTNITE 🤑BIGGEST FORTNITE LARP OF THE",
+    "source_channel": "archive.org mirror",
+    "clip_start": 123.0,
+    "clip_dur": 45.0
    }
   ],
   "reserved_n": [
@@ -5935,17 +5967,18 @@
    191,
    192,
    193,
-   194
+   194,
+   195
   ],
-  "harvested_total": 119,
+  "harvested_total": 120,
   "pool": [
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
+    "id": "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
+    "title": "20261107 PangiAlt GETTING PIRATE TOKEN ON FORTNITE 🤑BIGGEST FORTNITE LARP OF THE",
     "channel": "archive.org mirror",
     "published_at": "2026-11-23T18:43:00Z",
     "query": "",
-    "duration_s": 57,
+    "duration_s": 776,
     "origin": "archive"
    },
    {
