@@ -3201,12 +3201,13 @@
   "oYkW5BeO2sM",
   "ao:cooking-justin-and-amitty-on-fortnite",
   "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
-  "ao:fortnite-collabs-now-be-like-1080p"
+  "ao:fortnite-collabs-now-be-like-1080p",
+  "ao:among-us-guys-are-playing-fortnite-there-back-1080p"
  ],
  "query_cursor": 7,
  "quota": {
   "date": "2026-12-02",
-  "units_used": 6700
+  "units_used": 8300
  },
  "last_run": "2026-12-02",
  "last_run_ts": 1796202438,
@@ -6049,6 +6050,37 @@
     "source_channel": "archive.org mirror",
     "clip_start": 73.0,
     "clip_dur": 47.0
+   },
+   {
+    "slot": "2026-12-03T13:00:00+02:00",
+    "file": "short_20261203_1300.mp4",
+    "n": 196,
+    "meta": {
+     "title": "This hidden Fortnite map never gets boring 🎮",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 196
+    },
+    "source_id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
+    "source_title": "Among us guys are playing Fortnite there back",
+    "source_channel": "archive.org mirror",
+    "clip_start": 193.0,
+    "clip_dur": 90.0
    }
   ],
   "reserved_n": [
@@ -6140,405 +6172,435 @@
    191,
    192,
    193,
-   194
+   194,
+   196
   ],
-  "harvested_total": 120,
+  "harvested_total": 121,
   "pool": [
    {
-    "id": "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
-    "title": "20261107 PangiAlt GETTING PIRATE TOKEN ON FORTNITE 🤑BIGGEST FORTNITE LARP OF THE",
+    "id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
+    "title": "Among us guys are playing Fortnite there back",
     "channel": "archive.org mirror",
-    "published_at": "2026-11-23T18:43:00Z",
+    "published_at": "2026-12-01T10:00:13Z",
     "query": "",
-    "duration_s": 776,
+    "duration_s": 466,
     "origin": "archive"
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-23T18:00:14Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "AZ8xGdvpVzQ",
+    "title": "Fortnite Creative",
+    "channel": "Taylights",
+    "published_at": "2026-12-01T18:22:56Z",
+    "query": "fortnite deathrun gameplay",
+    "duration_s": 2460.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-24T11:40:33Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "iieOku1n6nM",
+    "title": "تعالوا تريدات ماب النط FORTNITE ❤️",
+    "channel": "gaming tube",
+    "published_at": "2026-12-01T10:45:18Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 2888.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
+    "id": "wbbQ3kPceD4",
+    "title": "Fortnite Infinite Season 1 NEW MAP Revealed - First Look + Release Date (Chapter 8)",
+    "channel": "kevinsmak",
+    "published_at": "2026-11-30T17:45:56Z",
+    "query": "fortnite map",
+    "duration_s": 243.0
+   },
+   {
+    "id": "exPBWNcXT44",
+    "title": "THE HORROR TRIALS ESCAPE (FORTNITE MAP HORROR GUIDE) bonebroshorror",
+    "channel": "LOR13",
+    "published_at": "2026-11-30T20:37:27Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1223.0
+   },
+   {
+    "id": "I0q5T4jaXzQ",
+    "title": "New BEST *NO TIMER* AFK Fortnite XP MAP How to LEVEL UP FAST in Treasure Hunters! (New SEASON)",
+    "channel": "wolfiegonnadab",
+    "published_at": "2026-12-01T07:30:35Z",
+    "query": "fortnite xp farm map",
+    "duration_s": 486.0
+   },
+   {
+    "id": "BezmRHuOvLA",
+    "title": "NEW INSANE AFK XP GLITCH in Fortnite CHAPTER 7 TREASURE HUNTERS SEASON (750k a Min!) Not Patched! 🤩😱",
+    "channel": "Rimon Adee",
+    "published_at": "2026-11-30T19:00:02Z",
+    "query": "fortnite afk xp map gameplay",
+    "duration_s": 270.0
+   },
+   {
+    "id": "ly7wC7p15wE",
+    "title": "Fortnite - Racer Tycoon (Creative Map)",
+    "channel": "Tropax",
+    "published_at": "2026-12-01T20:50:20Z",
+    "query": "fortnite creative map",
+    "duration_s": 314.0
+   },
+   {
+    "id": "sfcuyyEe6gg",
+    "title": "I ACTUALLY Found my DUO...",
+    "channel": "dazed firez!",
+    "published_at": "2026-12-02T05:30:34Z",
+    "query": "fortnite edit course gameplay",
+    "duration_s": 1488.0
+   },
+   {
+    "id": "lG6VNwFdWpA",
+    "title": "SELL FRIES! HORROR FORTNITE CREATIVE (TUTORIAL)",
+    "channel": "Johnald Games",
+    "published_at": "2026-12-01T22:00:24Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 2159.0
+   },
+   {
+    "id": "ecbNTu1Gupo",
+    "title": "GRINCH 2 HORROR FORTNITE (TUTORIAL) Wewee",
+    "channel": "Victrail",
+    "published_at": "2026-12-01T19:26:45Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 2360.0
+   },
+   {
+    "id": "Uhh2A016tDw",
+    "title": "THE BABADOOK IS HUNTING US IN FORTNITE HORROR! (SCARY)",
+    "channel": "GH0STSHAD0W77",
+    "published_at": "2026-12-01T02:00:21Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1704.0
+   },
+   {
+    "id": "rb_K7AF1tzM",
+    "title": "Top 5 HARDEST Parkour Craftland Maps 😱🔥 | Free Fire MAX",
+    "channel": "NOWAY GAMER",
+    "published_at": "2026-12-02T08:38:35Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 415.0
+   },
+   {
+    "id": "O3vLjDzWXIU",
+    "title": "THE BABADOOK (FORTNITE MAP HORROR GUIDE) brokenbirdz",
+    "channel": "LOR13",
+    "published_at": "2026-11-30T20:31:08Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1007.0
+   },
+   {
+    "id": "IOZinE0IL7s",
+    "title": "🔴 LIVE – TWO FORTNITE HORROR MAPS! 👻 ARE YOU ALONE? &amp; DAUGHTER | NO COMMENTARY",
+    "channel": "Savepoint Let’s Plays",
+    "published_at": "2026-12-02T11:13:59Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 2091.0
+   },
+   {
+    "id": "GbKxxpUjAlc",
+    "title": "تعالوا تريدات ماب النط FORTNITE ❤️",
+    "channel": "gaming tube",
+    "published_at": "2026-12-02T11:05:29Z",
+    "query": "fortnite deathrun gameplay",
+    "duration_s": 1353.0
+   },
+   {
+    "id": "xPviD2oCT9k",
+    "title": "205 Elimination &quot;ONE PIECE MAP&quot; Wins Gameplay Fortnite One Piece Season (PS5 Controller)",
+    "channel": "KapoKarti",
+    "published_at": "2026-12-01T15:00:37Z",
+    "query": "fortnite map",
+    "duration_s": 4477.0
+   },
+   {
+    "id": "Oy2Xfgrucgo",
+    "title": "FORTNITE INFINITE SEASON 1! (NEW MAP)",
+    "channel": "TogoZB",
+    "published_at": "2026-11-30T18:55:01Z",
+    "query": "fortnite map",
+    "duration_s": 962.0
+   },
+   {
+    "id": "y2tgo2aPzp4",
+    "title": "NEW INSANE AFK XP GLITCH in Fortnite CHAPTER 7 TREASURE HUNTERS SEASON (950k a Min!) Not Patched! 🤩😱",
+    "channel": "Rimon Adee",
+    "published_at": "2026-12-01T15:00:12Z",
+    "query": "fortnite afk xp map gameplay",
+    "duration_s": 254.0
+   },
+   {
+    "id": "Hutpb0OFXEY",
+    "title": "Fortnite 2 is HERE!",
+    "channel": "SypherPK",
+    "published_at": "2026-11-30T22:11:37Z",
+    "query": "fortnite map gameplay",
+    "duration_s": 844.0
+   },
+   {
+    "id": "PffLDoSMzls",
+    "title": "NEW INSANE AFK XP GLITCH in Fortnite CHAPTER 7 TREASURE HUNTERS SEASON (950k a Min!) Not Patched! 🤩😱",
+    "channel": "Rimon Adee",
+    "published_at": "2026-11-30T15:00:16Z",
+    "query": "fortnite afk xp map gameplay",
+    "duration_s": 278.0
+   },
+   {
+    "id": "rg729i6ne9k",
+    "title": "Fortnite 300+ Levels (Deathrun) ",
+    "channel": "papirokirk",
+    "published_at": "2026-12-01T03:05:30Z",
+    "query": "fortnite deathrun gameplay",
+    "duration_s": 1333.0
+   },
+   {
+    "id": "k695aBo5xhM",
+    "title": "INSANE *EASY* Fortnite *AFK* XP MAP! (950k a Min!) Not Patched! 🤩😱",
+    "channel": "Rimon Adee",
+    "published_at": "2026-12-01T01:00:14Z",
+    "query": "fortnite afk xp map gameplay",
+    "duration_s": 260.0
+   },
+   {
+    "id": "SwfUwyoyXYY",
+    "title": "Grinch 2 [Horror] - Fortnite Full Story Gameplay! 🎄😱",
+    "channel": "Gh0stWolfUndead",
+    "published_at": "2026-12-02T01:32:44Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 3185.0
+   },
+   {
+    "id": "1mWqD4H24ck",
+    "title": "Exploring the New Fortnite Infinite Map",
+    "channel": "Mr Jay O Why",
+    "published_at": "2026-11-30T16:04:58Z",
+    "query": "fortnite map",
+    "duration_s": 517.0
+   },
+   {
+    "id": "9tNafCW1crQ",
+    "title": "I Played The Babadook Horror Map in Fortnite... (BIG MISTAKE)",
+    "channel": "Gh0stWolfUndead",
+    "published_at": "2026-12-01T01:36:38Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1666.0
+   },
+   {
+    "id": "XiGbUeANuKs",
+    "title": "Finalmente Elitè 2 .#fortnite #fortnitereload #fortniteranked #elite #viralvideo #povs #pov #ranking",
+    "channel": "DIG_PIE19",
+    "published_at": "2026-11-30T14:58:09Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 931.0
+   },
+   {
+    "id": "UVTm4onLNy0",
+    "title": "TENTEI SOBREVIVER À CRECHE DO BUDDY NO FORTNITE!",
+    "channel": "Sarah Pissardini",
+    "published_at": "2026-11-30T13:45:32Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1218.0
+   },
+   {
+    "id": "Pp-Ashs6gdM",
+    "title": "Fortnite - Car Obby Parkour (Creative Map)",
+    "channel": "Tropax",
+    "published_at": "2026-11-29T20:52:51Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 309.0
+   },
+   {
+    "id": "tNwSvEaCOMc",
+    "title": "GILLA / GORILLA TAG HORROR *Multiplayer* (Fortnite Creative 2.0)",
+    "channel": "SuperBooZeus",
+    "published_at": "2026-11-29T20:01:14Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1188.0
+   },
+   {
+    "id": "Re5duDUbavk",
+    "title": "Fortnite HIDE OR DIE! 😱 Can I Survive This Horror Game?! | LJD",
+    "channel": "LJD",
+    "published_at": "2026-11-29T18:00:18Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 774.0
+   },
+   {
+    "id": "WwSwNQPtYpk",
+    "title": "NEW *BEST* AFK NO TIMER Fortnite XP MAP How To LEVEL UP FAST in Chapter 7 Season 5! (BEST XP MAP!)",
+    "channel": "Whoods",
+    "published_at": "2026-11-29T15:13:25Z",
+    "query": "fortnite xp farm map",
+    "duration_s": 345.0
+   },
+   {
+    "id": "EFuZJc9vemo",
+    "title": "🔥 Adventure Amazon Forest Parkour 🌳 | BGMI WOW Mode Gameplay | WOW Code: 554128 #wow #bgmiwow ",
+    "channel": "Cristyop",
+    "published_at": "2026-11-29T03:50:33Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 991.0
+   },
+   {
+    "id": "II898imL1CI",
+    "title": "NEW *BEST* AFK NO TIMER Fortnite XP MAP How To LEVEL UP FAST in Chapter 7 Season 5! (NEW BEST MAP!)",
+    "channel": "Whoods",
+    "published_at": "2026-11-28T13:54:11Z",
+    "query": "fortnite xp map",
+    "duration_s": 354.0
+   },
+   {
+    "id": "WFAvlBF4O48",
+    "title": "NEW *BEST* AFK NO TIMER Fortnite XP MAP How To LEVEL UP FAST in Chapter 7 Season 5! (BEST MAP!)",
+    "channel": "Whoods",
+    "published_at": "2026-11-26T13:13:59Z",
+    "query": "fortnite xp farm map",
+    "duration_s": 335.0
+   },
+   {
+    "id": "oEaJH0Cx2a0",
+    "title": "SUNNY SAYS / SUZY SAYS HORROR FORTNITE (TUTORIAL) Zombiemod",
+    "channel": "Victrail",
+    "published_at": "2026-11-25T18:06:54Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1118.0
+   },
+   {
+    "id": "OpLxhEnEztQ",
+    "title": "NEW *BEST* AFK NO TIMER Fortnite XP MAP How To LEVEL UP FAST in Chapter 7 Season 5! (BEST METHOD!)",
+    "channel": "Whoods",
     "published_at": "2026-11-24T12:44:33Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "query": "fortnite afk xp map gameplay",
+    "duration_s": 348.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-24T16:54:52Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:cooking-justin-and-amitty-on-fortnite",
-    "title": "COOKING JUSTIN AND AMITTY ON FORTNITE",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-13T17:41:39Z",
-    "query": "",
-    "duration_s": 580,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-21T22:08:30Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-11T18:30:06Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-23T18:27:45Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-07T18:07:34Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-10T15:00:17Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-22T23:47:15Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-22T17:59:18Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-11T05:12:06Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-23T19:04:25Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
+    "id": "FgDF_1toSwc",
+    "title": "NEW *BEST* AFK NO TIMER Fortnite XP MAP How To LEVEL UP FAST in Chapter 7 Season 5! (New MAP!)",
+    "channel": "Whoods",
     "published_at": "2026-11-23T14:30:46Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "query": "fortnite xp map",
+    "duration_s": 357.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-08T18:49:57Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "N93LJD3DIb4",
+    "title": "This fortnite deathrun map Is impossible",
+    "channel": "Markthegeek",
+    "published_at": "2026-11-18T17:16:52Z",
+    "query": "fortnite deathrun gameplay",
+    "duration_s": 1097.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-23T12:00:10Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "CiS1ln4beLo",
+    "title": "I Played the SCARIEST Fortnite Horror Map… NEVER AGAIN",
+    "channel": "Levese",
+    "published_at": "2026-11-17T18:04:28Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1275.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-22T23:58:19Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "ECO29qQlGb8",
+    "title": "30 LEVELS HARD PARKOUR DEATHRUN! 😱 Fortnite",
+    "channel": "DJ Shadow Kid",
+    "published_at": "2026-11-14T12:57:45Z",
+    "query": "fortnite deathrun gameplay",
+    "duration_s": 441.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-24T01:00:24Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "IPfr2JYXQCU",
+    "title": "Custom LOOT POOLS, Camera Modifiers, Perception API &amp; More in Fortnite Creative/UEFN! (Update 43.10)",
+    "channel": "Howtwoboss",
+    "published_at": "2026-11-12T16:46:01Z",
+    "query": "fortnite creative map",
+    "duration_s": 1064.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-16T21:00:26Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "VA4eR9Y7VuY",
+    "title": "松葉壮 205号室 MATSUBA-SOU: ROOM 205 HORROR FORTNITE (TUTORIAL) ALL 3 ENDINGS",
+    "channel": "Victrail",
+    "published_at": "2026-11-11T18:30:06Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 1330.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-22T09:46:39Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-05T16:45:01Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-03T01:24:14Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-11-01T11:31:58Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
+    "id": "ZYZo0WNSKW0",
+    "title": "How To LEVEL UP FAST in Fortnite Chapter 7 Season 5! (NO TIMER XP MAP)",
+    "channel": "KavuN Fortnite",
     "published_at": "2026-11-01T09:36:26Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "query": "fortnite xp farming gameplay",
+    "duration_s": 758.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-10-31T16:00:03Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "oGn2vQhUUAw",
+    "title": "UNFOUND HORROR FORTNITE (TUTORIAL) Vency",
+    "channel": "Victrail",
+    "published_at": "2026-10-28T15:36:51Z",
+    "query": "fortnite horror map gameplay",
+    "duration_s": 2648.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-10-28T16:02:09Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "NVCOFI3NIcE",
+    "title": "Build a Playable Fortnite Game with AI (UEFN MCP + Claude Code)",
+    "channel": "UnrealOps",
+    "published_at": "2026-10-25T15:30:15Z",
+    "query": "UEFN map gameplay",
+    "duration_s": 1051.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-10-15T18:00:34Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "4_otWoS6f7M",
+    "title": "We made a Map In ONE HOUR in Fortnite Creative!",
+    "channel": "Axo Creates",
+    "published_at": "2026-09-13T18:45:15Z",
+    "query": "fortnite creative map gameplay",
+    "duration_s": 492.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-09-27T20:00:14Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "GvGosL7MbHQ",
+    "title": "Only 0.001% Of People Can BEAT This FORTNITE PARKOUR MAP!",
+    "channel": "Ruttobiya",
+    "published_at": "2026-09-09T01:13:28Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 363.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-09-24T09:54:31Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "-o_9rpTlUYw",
+    "title": "Fortnite 500 Levels Parkour (No Commentary) - RTX 5050 Max Settings",
+    "channel": "Poinr",
+    "published_at": "2026-09-05T14:00:10Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 1880.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-09-09T21:00:32Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "pW7olKTZxiA",
+    "title": "[NO COPYRIGHT] Fortnite Parkour Gameplay | Background Footage",
+    "channel": "Poinr",
+    "published_at": "2026-08-15T16:00:05Z",
+    "query": "fortnite parkour map gameplay",
+    "duration_s": 895.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-09-02T19:00:38Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "AqzYvlauB_I",
+    "title": "Fortnite just leaked Season 4!",
+    "channel": "SypherPK",
+    "published_at": "2026-08-05T20:37:07Z",
+    "query": "fortnite map gameplay",
+    "duration_s": 802.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-08-30T04:35:43Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "id": "9HvK-yFYhlY",
+    "title": "NEW BEST *AFK* NO TIMER XP MAP TO LEVEL UP &amp; Farm XP on FORTNITE Chapter 7 Season 3!! (160,000 XP)",
+    "channel": "Whoods",
+    "published_at": "2026-08-03T13:30:08Z",
+    "query": "fortnite xp farming gameplay",
+    "duration_s": 271.0
    },
    {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-08-22T13:22:35Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-08-13T21:08:32Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-04-12T17:02:47Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-04-02T18:00:39Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-02-28T19:00:06Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-02-08T22:07:21Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
+    "id": "dOzmWkuJuq4",
+    "title": "How to INSTANTLY EDIT FASTER in Fortnite! (Console &amp; PC)",
+    "channel": "Exrtive",
     "published_at": "2026-01-31T22:50:32Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2026-01-10T18:54:28Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2025-12-27T21:00:20Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
-   },
-   {
-    "id": "ao:fortnite-collabs-now-be-like-1080p",
-    "title": "Fortnite collabs now be like:",
-    "channel": "archive.org mirror",
-    "published_at": "2025-12-27T15:11:54Z",
-    "query": "",
-    "duration_s": 57,
-    "origin": "archive"
+    "query": "fortnite edit course gameplay",
+    "duration_s": 313.0
    }
   ],
   "harvest_started_ts": "2026-11-21T11:45:00Z",
