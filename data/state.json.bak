@@ -349,6 +349,33 @@
    "giveaway_comment": "2026-12-01T23:37:34+00:00"
   },
   {
+   "n": 106,
+   "source_id": "xbybKqZWGCM",
+   "source_title": "UNFOUND FORTNITE HORROR MAP",
+   "source_channel": "MAMATT53",
+   "date": "2026-12-02",
+   "video_id": "5HJ-wCkuhjg",
+   "clip_start": 2480.0,
+   "clip_dur": 45.0,
+   "title": "This secret Fortnite map does the grinding for you 💡",
+   "slot": "2026-12-02T13:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_106.mp4",
+    "artifact": "media-cache-2026-12-02",
+    "run_id": "46844108778",
+    "size": 22138819
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
    "n": 107,
    "source_id": "4_3OYWrQZkc",
    "source_title": "NEW WIDOWMAKER SKIN! 144 Elimination Solo &quot;RELOAD” Gameplay Wins (Fortnite Chapter 7 PS5 Controller)",
@@ -466,8 +493,8 @@
      "status": "pending"
     }
    },
-   "verified": "2026-12-02T08:44:37+00:00",
-   "giveaway_comment": "2026-12-02T08:44:37+00:00"
+   "verified": "2026-12-02T09:07:18+00:00",
+   "giveaway_comment": "2026-12-02T09:07:18+00:00"
   },
   {
    "n": 11,
@@ -556,6 +583,60 @@
    "giveaway_comment": "2026-11-30T23:59:30+00:00"
   },
   {
+   "n": 140,
+   "source_id": "bHDSVowwu5w",
+   "source_title": "I Tested Pirate Shop Token Clickbait Fortnite Shorts!",
+   "source_channel": "Ali-A",
+   "date": "2026-12-02",
+   "video_id": "XX64gWugOwc",
+   "clip_start": 1001.0,
+   "clip_dur": 70.0,
+   "title": "This cursed Fortnite map should come with a warning ⚠️",
+   "slot": "2026-12-02T19:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_140.mp4",
+    "artifact": "media-cache-2026-12-02",
+    "run_id": "46844108778",
+    "size": 64657031
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 141,
+   "source_id": "ao:fortnite-x-hatsune-miku-cyclone-bundle-gameplay-review-yt.savetube.me",
+   "source_title": "FORTNITE X HATSUNE MIKU CYCLONE BUNDLE GAMEPLAY & REVIEW",
+   "source_channel": "archive.org mirror",
+   "date": "2026-12-02",
+   "video_id": "WkabkXxUAdk",
+   "clip_start": 738.0,
+   "clip_dur": 63.0,
+   "title": "This tiny Fortnite map gives XP while you AFK 😴",
+   "slot": "2026-12-03T07:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_141.mp4",
+    "artifact": "media-cache-2026-12-02",
+    "run_id": "46844108778",
+    "size": 56830432
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
    "n": 19,
    "source_id": "GFOhf9wFzQ8",
    "source_title": "I Made a Battle Royale in Fortnite Creative - Part 2",
@@ -594,6 +675,32 @@
    },
    "media": null,
    "giveaway_comment": "2026-11-23T12:42:38+00:00"
+  },
+  {
+   "n": 195,
+   "source_id": "ao:fortnite-collabs-now-be-like-1080p",
+   "source_title": "Fortnite collabs now be like:",
+   "source_channel": "archive.org mirror",
+   "date": "2026-12-02",
+   "video_id": "LyGpfObFDg8",
+   "clip_start": 4.58,
+   "clip_dur": 45.0,
+   "title": "Insane: This Fortnite creative map hides free skins 🎁",
+   "slot": "2026-12-03T01:00:00+02:00",
+   "media": {
+    "file": "short_195.mp4",
+    "artifact": "media-cache-2026-12-02",
+    "run_id": "46844108778",
+    "size": 5698608
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
   },
   {
    "n": 2,
@@ -3091,17 +3198,18 @@
   "j8GsELPU2eI",
   "oYkW5BeO2sM",
   "ao:cooking-justin-and-amitty-on-fortnite",
-  "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni"
+  "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
+  "ao:fortnite-collabs-now-be-like-1080p"
  ],
- "query_cursor": 6,
+ "query_cursor": 7,
  "quota": {
-  "date": "2026-12-01",
-  "units_used": 4902
+  "date": "2026-12-02",
+  "units_used": 6700
  },
- "last_run": "2026-11-30",
- "last_run_ts": 1796052696,
+ "last_run": "2026-12-02",
+ "last_run_ts": 1796202438,
  "stats": {
-  "shorts_published": 66,
+  "shorts_published": 70,
   "days_active": 0
  },
  "used_drops": [
@@ -3171,7 +3279,11 @@
    "2026-12-01T07:00:00+02:00",
    "2026-12-01T19:00:00+02:00",
    "2026-12-02T01:00:00+02:00",
-   "2026-12-02T07:00:00+02:00"
+   "2026-12-02T07:00:00+02:00",
+   "2026-12-02T13:00:00+02:00",
+   "2026-12-02T19:00:00+02:00",
+   "2026-12-03T01:00:00+02:00",
+   "2026-12-03T07:00:00+02:00"
   ]
  },
  "bank": {
@@ -3361,37 +3473,6 @@
     "source_title": "Fortnite Hide &amp; Seek, BUT It&#39;s Halloween...",
     "source_channel": "SypherPK",
     "clip_start": 452.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-11-30T06:00:00+02:00",
-    "file": "short_20261130_0600.mp4",
-    "n": 106,
-    "meta": {
-     "title": "This secret Fortnite map does the grinding for you 💡",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 106
-    },
-    "source_id": "xbybKqZWGCM",
-    "source_title": "UNFOUND FORTNITE HORROR MAP",
-    "source_channel": "MAMATT53",
-    "clip_start": 2480.0,
     "clip_dur": 45.0
    },
    {
@@ -4323,68 +4404,6 @@
     "source_channel": "Anyme TV",
     "clip_start": 530.0,
     "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-11-30T12:00:00+02:00",
-    "file": "short_20261130_1200.mp4",
-    "n": 140,
-    "meta": {
-     "title": "This cursed Fortnite map should come with a warning ⚠️",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 140
-    },
-    "source_id": "bHDSVowwu5w",
-    "source_title": "I Tested Pirate Shop Token Clickbait Fortnite Shorts!",
-    "source_channel": "Ali-A",
-    "clip_start": 1001.0,
-    "clip_dur": 70.0
-   },
-   {
-    "slot": "2026-11-30T18:00:00+02:00",
-    "file": "short_20261130_1800.mp4",
-    "n": 141,
-    "meta": {
-     "title": "This tiny Fortnite map gives XP while you AFK 😴",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 141
-    },
-    "source_id": "ao:fortnite-x-hatsune-miku-cyclone-bundle-gameplay-review-yt.savetube.me",
-    "source_title": "FORTNITE X HATSUNE MIKU CYCLONE BUNDLE GAMEPLAY & REVIEW",
-    "source_channel": "archive.org mirror",
-    "clip_start": 738.0,
-    "clip_dur": 63.0
    },
    {
     "slot": "2026-12-01T00:00:00+02:00",
@@ -6028,37 +6047,6 @@
     "source_channel": "archive.org mirror",
     "clip_start": 73.0,
     "clip_dur": 47.0
-   },
-   {
-    "slot": "2026-11-30T13:00:00+02:00",
-    "file": "short_20261130_1300.mp4",
-    "n": 195,
-    "meta": {
-     "title": "This Fortnite creative map hides a secret nobody found 👀",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 195
-    },
-    "source_id": "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
-    "source_title": "20261107 PangiAlt GETTING PIRATE TOKEN ON FORTNITE 🤑BIGGEST FORTNITE LARP OF THE",
-    "source_channel": "archive.org mirror",
-    "clip_start": 123.0,
-    "clip_dur": 45.0
    }
   ],
   "reserved_n": [
@@ -6068,7 +6056,6 @@
    90,
    104,
    105,
-   106,
    109,
    110,
    111,
@@ -6099,8 +6086,6 @@
    136,
    137,
    138,
-   140,
-   141,
    142,
    143,
    144,
@@ -6153,8 +6138,7 @@
    191,
    192,
    193,
-   194,
-   195
+   194
   ],
   "harvested_total": 120,
   "pool": [
