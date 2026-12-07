@@ -3823,7 +3823,8 @@
   "ao:cooking-justin-and-amitty-on-fortnite",
   "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
   "ao:fortnite-collabs-now-be-like-1080p",
-  "ao:among-us-guys-are-playing-fortnite-there-back-1080p"
+  "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
+  "ao:webtv-public-20261206-7783c44f73af"
  ],
  "query_cursor": 7,
  "quota": {
@@ -6435,6 +6436,37 @@
     "source_channel": "archive.org mirror",
     "clip_start": 73.0,
     "clip_dur": 47.0
+   },
+   {
+    "slot": "2026-12-07T13:00:00+02:00",
+    "file": "short_20261207_1300.mp4",
+    "n": 197,
+    "meta": {
+     "title": "This cursed Fortnite map gives XP while you AFK 😴",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 197
+    },
+    "source_id": "ao:webtv-public-20261206-7783c44f73af",
+    "source_title": "Drake bate recorde mundial de público no Fortnite",
+    "source_channel": "archive.org mirror",
+    "clip_start": 411.5,
+    "clip_dur": 68.0
    }
   ],
   "reserved_n": [
@@ -6518,9 +6550,10 @@
    191,
    192,
    193,
-   194
+   194,
+   197
   ],
-  "harvested_total": 121,
+  "harvested_total": 122,
   "pool": [
    {
     "id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
@@ -6532,12 +6565,13 @@
     "origin": "archive"
    },
    {
-    "id": "AZ8xGdvpVzQ",
-    "title": "Fortnite Creative",
-    "channel": "Taylights",
+    "id": "ao:webtv-public-20261206-7783c44f73af",
+    "title": "Drake bate recorde mundial de público no Fortnite",
+    "channel": "archive.org mirror",
     "published_at": "2026-12-01T18:22:56Z",
-    "query": "fortnite deathrun gameplay",
-    "duration_s": 2460.0
+    "query": "",
+    "duration_s": 85,
+    "origin": "archive"
    },
    {
     "id": "iieOku1n6nM",
