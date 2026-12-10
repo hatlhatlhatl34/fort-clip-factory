@@ -4305,7 +4305,8 @@
   "ao:twitch-pangialt-2026-11-07-12-13-07-720p-fortnite-getting-pirate-token-on-fortni",
   "ao:fortnite-collabs-now-be-like-1080p",
   "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
-  "ao:webtv-public-20261206-7783c44f73af"
+  "ao:webtv-public-20261206-7783c44f73af",
+  "ao:fortnite-troll-boxfights-gameplay-with-john-and-canadian-ribbon"
  ],
  "query_cursor": 7,
  "quota": {
@@ -6772,6 +6773,37 @@
     "source_channel": "archive.org mirror",
     "clip_start": 411.5,
     "clip_dur": 68.0
+   },
+   {
+    "slot": "2026-12-15T13:00:00+02:00",
+    "file": "short_20261215_1300.mp4",
+    "n": 198,
+    "meta": {
+     "title": "This tiny Fortnite map never gets boring 🎮",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 198
+    },
+    "source_id": "ao:fortnite-troll-boxfights-gameplay-with-john-and-canadian-ribbon",
+    "source_title": "Fortnite Troll Boxfights Gameplay (with John And Canadian Ribbon)",
+    "source_channel": "archive.org mirror",
+    "clip_start": 156.2,
+    "clip_dur": 47.0
    }
   ],
   "reserved_n": [
@@ -6850,9 +6882,10 @@
    192,
    193,
    194,
-   197
+   197,
+   198
   ],
-  "harvested_total": 122,
+  "harvested_total": 123,
   "pool": [
    {
     "id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
@@ -7033,12 +7066,13 @@
     "duration_s": 1333.0
    },
    {
-    "id": "k695aBo5xhM",
-    "title": "INSANE *EASY* Fortnite *AFK* XP MAP! (950k a Min!) Not Patched! 🤩😱",
-    "channel": "Rimon Adee",
+    "id": "ao:fortnite-troll-boxfights-gameplay-with-john-and-canadian-ribbon",
+    "title": "Fortnite Troll Boxfights Gameplay (with John And Canadian Ribbon)",
+    "channel": "archive.org mirror",
     "published_at": "2026-12-01T01:00:14Z",
-    "query": "fortnite afk xp map gameplay",
-    "duration_s": 260.0
+    "query": "",
+    "duration_s": 219,
+    "origin": "archive"
    },
    {
     "id": "SwfUwyoyXYY",
