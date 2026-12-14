@@ -1511,9 +1511,9 @@
    "crosspost": {
     "ig": {
      "status": "failed",
-     "attempts": 1,
+     "attempts": 2,
      "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-     "ts": 1797169251
+     "ts": 1797225508
     },
     "fb": {
      "status": "done",
@@ -1601,10 +1601,24 @@
    },
    "crosspost": {
     "ig": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797226018
     },
     "fb": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797226164
+    },
+    "tiktok": {
+     "status": "done",
+     "publish_id": "v_pub_file~v2-1.7719027111243237382",
+     "error": "upload in flight — re-check before re-post",
+     "ts": 1797226192,
+     "media_id": "v_pub_file~v2-1.7719027111243237382",
+     "attempts": 1
     }
    },
    "verified": "2026-12-13T18:09:15+00:00",
@@ -1630,10 +1644,24 @@
    },
    "crosspost": {
     "ig": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797226696
     },
     "fb": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797226885
+    },
+    "tiktok": {
+     "status": "done",
+     "publish_id": "v_pub_file~v2-1.7719029609770354708",
+     "error": "upload in flight — re-check before re-post",
+     "ts": 1797226912,
+     "media_id": "v_pub_file~v2-1.7719029609770354708",
+     "attempts": 1
     }
    },
    "verified": "2026-12-14T00:49:19+00:00",
@@ -2257,10 +2285,24 @@
    },
    "crosspost": {
     "ig": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797227426
     },
     "fb": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 1,
+     "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+     "ts": 1797227553
+    },
+    "tiktok": {
+     "status": "done",
+     "publish_id": "v_pub_file~v2-1.7719032871578814485",
+     "error": "upload in flight — re-check before re-post",
+     "ts": 1797227581,
+     "media_id": "v_pub_file~v2-1.7719032871578814485",
+     "attempts": 1
     }
    }
   },
