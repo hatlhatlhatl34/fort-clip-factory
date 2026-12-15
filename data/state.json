@@ -5213,7 +5213,9 @@
   "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
   "ao:webtv-public-20261206-7783c44f73af",
   "ao:fortnite-troll-boxfights-gameplay-with-john-and-canadian-ribbon",
-  "ao:asmr-tu-novio-femboy-tsundere-consigue-el-token-pirata-en-fortnite-vocaloid-asmr-kagamine-len"
+  "ao:asmr-tu-novio-femboy-tsundere-consigue-el-token-pirata-en-fortnite-vocaloid-asmr-kagamine-len",
+  "ao:webtv-public-20261214-57ee4eb7235b",
+  "ao:httpswww.youtube.comwatchv0hqc8gerpo0"
  ],
  "query_cursor": 8,
  "quota": {
@@ -7485,6 +7487,68 @@
     "source_channel": "archive.org mirror",
     "clip_start": 403.4,
     "clip_dur": 45.0
+   },
+   {
+    "slot": "2026-12-17T07:00:00+02:00",
+    "file": "short_20261217_0700.mp4",
+    "n": 200,
+    "meta": {
+     "title": "This Fortnite creative map gives XP while you AFK 😴",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 200
+    },
+    "source_id": "ao:webtv-public-20261214-57ee4eb7235b",
+    "source_title": "Fortnite traz personagens de Vingadores",
+    "source_channel": "archive.org mirror",
+    "clip_start": 47.6,
+    "clip_dur": 45.0
+   },
+   {
+    "slot": "2026-12-20T13:00:00+02:00",
+    "file": "short_20261220_1300.mp4",
+    "n": 201,
+    "meta": {
+     "title": "Crazy: This cursed Fortnite map rewards you for doing NOTHING 💯",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 201
+    },
+    "source_id": "ao:httpswww.youtube.comwatchv0hqc8gerpo0",
+    "source_title": "He Tried Killing His Mom Over FORTNITE...",
+    "source_channel": "archive.org mirror",
+    "clip_start": 455.0,
+    "clip_dur": 45.0
    }
   ],
   "reserved_n": [
@@ -7556,9 +7620,11 @@
    193,
    197,
    198,
-   199
+   199,
+   200,
+   201
   ],
-  "harvested_total": 124,
+  "harvested_total": 126,
   "pool": [
    {
     "id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
@@ -7603,12 +7669,13 @@
     "duration_s": 1223.0
    },
    {
-    "id": "I0q5T4jaXzQ",
-    "title": "New BEST *NO TIMER* AFK Fortnite XP MAP How to LEVEL UP FAST in Treasure Hunters! (New SEASON)",
-    "channel": "wolfiegonnadab",
+    "id": "ao:webtv-public-20261214-57ee4eb7235b",
+    "title": "Fortnite traz personagens de Vingadores",
+    "channel": "archive.org mirror",
     "published_at": "2026-12-01T07:30:35Z",
-    "query": "fortnite xp farm map",
-    "duration_s": 486.0
+    "query": "",
+    "duration_s": 63,
+    "origin": "archive"
    },
    {
     "id": "BezmRHuOvLA",
@@ -7716,12 +7783,13 @@
     "duration_s": 254.0
    },
    {
-    "id": "Hutpb0OFXEY",
-    "title": "Fortnite 2 is HERE!",
-    "channel": "SypherPK",
+    "id": "ao:httpswww.youtube.comwatchv0hqc8gerpo0",
+    "title": "He Tried Killing His Mom Over FORTNITE...",
+    "channel": "archive.org mirror",
     "published_at": "2026-11-30T22:11:37Z",
-    "query": "fortnite map gameplay",
-    "duration_s": 844.0
+    "query": "",
+    "duration_s": 903,
+    "origin": "archive"
    },
    {
     "id": "PffLDoSMzls",
