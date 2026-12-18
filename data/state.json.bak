@@ -2966,8 +2966,116 @@
     },
     "yt_links": true
    },
-   "verified": "2026-12-18T08:13:51+00:00",
-   "giveaway_comment": "2026-12-18T08:13:51+00:00"
+   "verified": "2026-12-18T08:22:52+00:00",
+   "giveaway_comment": "2026-12-18T08:22:52+00:00"
+  },
+  {
+   "n": 162,
+   "source_id": "q3FIKEIgLH8",
+   "source_title": "Fortnite Horror Map: AOMI&#39;S HOUSE (feat. My Sister &amp; Tobi)",
+   "source_channel": "Moonru Vaartaloo",
+   "date": "2026-12-18",
+   "video_id": "4-ycyNz60PQ",
+   "clip_start": 1509.0,
+   "clip_dur": 45.0,
+   "title": "This tiny Fortnite map is straight up FREE XP 🔥",
+   "slot": "2026-12-18T13:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_162.mp4",
+    "artifact": "media-cache-2026-12-18",
+    "run_id": "50254812930",
+    "size": 41649262
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 163,
+   "source_id": "4N7YmIP2Uco",
+   "source_title": "WOW MODE MAP CODE 524402 FRIEND ADVENTUR #BGMIParkour #BGMI #PUBGMobile #BGMIGameplay #WorldOfWonder",
+   "source_channel": "Ar Gamer",
+   "date": "2026-12-18",
+   "video_id": "u9Dq5oy9yGM",
+   "clip_start": 414.0,
+   "clip_dur": 45.0,
+   "title": "This tiny Fortnite map rewards you for doing NOTHING 💯",
+   "slot": "2026-12-18T19:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_163.mp4",
+    "artifact": "media-cache-2026-12-18",
+    "run_id": "50254812930",
+    "size": 42217327
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 164,
+   "source_id": "ao:youtube-0PnfwPpXaOg",
+   "source_title": "RICEGUM ROASTED ME! (RiceGum Fake Fortnite Gameplay)",
+   "source_channel": "archive.org mirror",
+   "date": "2026-12-18",
+   "video_id": "Gy1iDALdMS8",
+   "clip_start": 198.0,
+   "clip_dur": 67.0,
+   "title": "Insane: This secret Fortnite map is straight up FREE XP 🔥",
+   "slot": "2026-12-19T01:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_164.mp4",
+    "artifact": "media-cache-2026-12-18",
+    "run_id": "50254812930",
+    "size": 34650915
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 165,
+   "source_id": "MpP4ErQBT10",
+   "source_title": "NIGHT WARD 夜間病棟 HORROR FORTNITE (TUTORIAL) ALL 3 ENDINGS",
+   "source_channel": "Victrail",
+   "date": "2026-12-18",
+   "video_id": "P3tdjVAdzBQ",
+   "clip_start": 553.0,
+   "clip_dur": 45.0,
+   "title": "Wait for it… This forgotten Fortnite map levels you up FAST ⚡",
+   "slot": "2026-12-19T07:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_165.mp4",
+    "artifact": "media-cache-2026-12-18",
+    "run_id": "50254812930",
+    "size": 25823033
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
   },
   {
    "n": 19,
@@ -5654,13 +5762,13 @@
  ],
  "query_cursor": 8,
  "quota": {
-  "date": "2026-12-17",
-  "units_used": 4953
+  "date": "2026-12-18",
+  "units_used": 6400
  },
- "last_run": "2026-12-17",
- "last_run_ts": 1797507428,
+ "last_run": "2026-12-18",
+ "last_run_ts": 1797582172,
  "stats": {
-  "shorts_published": 121,
+  "shorts_published": 125,
   "days_active": 0
  },
  "used_drops": [
@@ -5785,7 +5893,11 @@
    "2026-12-17T07:00:00+02:00",
    "2026-12-17T19:00:00+02:00",
    "2026-12-18T01:00:00+02:00",
-   "2026-12-18T07:00:00+02:00"
+   "2026-12-18T07:00:00+02:00",
+   "2026-12-18T13:00:00+02:00",
+   "2026-12-18T19:00:00+02:00",
+   "2026-12-19T01:00:00+02:00",
+   "2026-12-19T07:00:00+02:00"
   ]
  },
  "bank": {
@@ -6750,130 +6862,6 @@
     "source_title": "Fortnite Festival - All I Want For Christmas Is You Gameplay (5 Stars)",
     "source_channel": "archive.org mirror",
     "clip_start": 70.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-13T12:00:00+02:00",
-    "file": "short_20261213_1200.mp4",
-    "n": 162,
-    "meta": {
-     "title": "This tiny Fortnite map is straight up FREE XP 🔥",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 162
-    },
-    "source_id": "q3FIKEIgLH8",
-    "source_title": "Fortnite Horror Map: AOMI&#39;S HOUSE (feat. My Sister &amp; Tobi)",
-    "source_channel": "Moonru Vaartaloo",
-    "clip_start": 1509.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-13T18:00:00+02:00",
-    "file": "short_20261213_1800.mp4",
-    "n": 163,
-    "meta": {
-     "title": "This tiny Fortnite map rewards you for doing NOTHING 💯",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 163
-    },
-    "source_id": "4N7YmIP2Uco",
-    "source_title": "WOW MODE MAP CODE 524402 FRIEND ADVENTUR #BGMIParkour #BGMI #PUBGMobile #BGMIGameplay #WorldOfWonder",
-    "source_channel": "Ar Gamer",
-    "clip_start": 414.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-14T00:00:00+02:00",
-    "file": "short_20261214_0000.mp4",
-    "n": 164,
-    "meta": {
-     "title": "Insane: This secret Fortnite map is straight up FREE XP 🔥",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 164
-    },
-    "source_id": "ao:youtube-0PnfwPpXaOg",
-    "source_title": "RICEGUM ROASTED ME! (RiceGum Fake Fortnite Gameplay)",
-    "source_channel": "archive.org mirror",
-    "clip_start": 198.0,
-    "clip_dur": 67.0
-   },
-   {
-    "slot": "2026-12-14T06:00:00+02:00",
-    "file": "short_20261214_0600.mp4",
-    "n": 165,
-    "meta": {
-     "title": "Wait for it… This forgotten Fortnite map levels you up FAST ⚡",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 165
-    },
-    "source_id": "MpP4ErQBT10",
-    "source_title": "NIGHT WARD 夜間病棟 HORROR FORTNITE (TUTORIAL) ALL 3 ENDINGS",
-    "source_channel": "Victrail",
-    "clip_start": 553.0,
     "clip_dur": 45.0
    },
    {
@@ -7932,10 +7920,6 @@
    156,
    157,
    158,
-   162,
-   163,
-   164,
-   165,
    166,
    167,
    168,
