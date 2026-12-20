@@ -5953,7 +5953,8 @@
   "ao:fortnite-troll-boxfights-gameplay-with-john-and-canadian-ribbon",
   "ao:asmr-tu-novio-femboy-tsundere-consigue-el-token-pirata-en-fortnite-vocaloid-asmr-kagamine-len",
   "ao:webtv-public-20261214-57ee4eb7235b",
-  "ao:httpswww.youtube.comwatchv0hqc8gerpo0"
+  "ao:httpswww.youtube.comwatchv0hqc8gerpo0",
+  "ao:this-player-hacked-into-fortnite-fortnite-hacker-fortnite-short-film"
  ],
  "query_cursor": 8,
  "quota": {
@@ -7991,6 +7992,37 @@
     "source_channel": "archive.org mirror",
     "clip_start": 455.0,
     "clip_dur": 45.0
+   },
+   {
+    "slot": "2026-12-27T07:00:00+02:00",
+    "file": "short_20261227_0700.mp4",
+    "n": 202,
+    "meta": {
+     "title": "This hidden Fortnite map does the grinding for you 💡",
+     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
+     "tags": [
+      "fortnite",
+      "fortnite creative",
+      "fortnite map",
+      "map code",
+      "fortnite clips",
+      "creative map",
+      "uefn",
+      "fortnite gameplay",
+      "fortnite shorts",
+      "map gameplay",
+      "fortnite xp map",
+      "free skins",
+      "level up fast",
+      "fortnite battle pass"
+     ],
+     "n": 202
+    },
+    "source_id": "ao:this-player-hacked-into-fortnite-fortnite-hacker-fortnite-short-film",
+    "source_title": "THIS PLAYER HACKED INTO FORTNITE FORTNITE HACKER Fortnite Short Film",
+    "source_channel": "archive.org mirror",
+    "clip_start": 559.0,
+    "clip_dur": 45.0
    }
   ],
   "reserved_n": [
@@ -8054,9 +8086,10 @@
    198,
    199,
    200,
-   201
+   201,
+   202
   ],
-  "harvested_total": 126,
+  "harvested_total": 127,
   "pool": [
    {
     "id": "ao:among-us-guys-are-playing-fortnite-there-back-1080p",
@@ -8321,12 +8354,13 @@
     "duration_s": 345.0
    },
    {
-    "id": "EFuZJc9vemo",
-    "title": "🔥 Adventure Amazon Forest Parkour 🌳 | BGMI WOW Mode Gameplay | WOW Code: 554128 #wow #bgmiwow ",
-    "channel": "Cristyop",
+    "id": "ao:this-player-hacked-into-fortnite-fortnite-hacker-fortnite-short-film",
+    "title": "THIS PLAYER HACKED INTO FORTNITE FORTNITE HACKER Fortnite Short Film",
+    "channel": "archive.org mirror",
     "published_at": "2026-11-29T03:50:33Z",
-    "query": "fortnite parkour map gameplay",
-    "duration_s": 991.0
+    "query": "",
+    "duration_s": 1143,
+    "origin": "archive"
    },
    {
     "id": "II898imL1CI",
