@@ -3519,8 +3519,89 @@
     },
     "yt_links": true
    },
-   "verified": "2026-12-22T11:28:33+00:00",
-   "giveaway_comment": "2026-12-22T11:28:33+00:00"
+   "verified": "2026-12-22T11:35:32+00:00",
+   "giveaway_comment": "2026-12-22T11:35:32+00:00"
+  },
+  {
+   "n": 174,
+   "source_id": "E6fvLlpZvMY",
+   "source_title": "Fortnite SEASON 3 is HERE!",
+   "source_channel": "SypherPK",
+   "date": "2026-12-22",
+   "video_id": "c4PwOr8CnRk",
+   "clip_start": 291.0,
+   "clip_dur": 45.0,
+   "title": "Insane: The best Fortnite map never gets boring 🎮",
+   "slot": "2026-12-22T19:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_174.mp4",
+    "artifact": "media-cache-2026-12-22",
+    "run_id": "51045894765",
+    "size": 50151189
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 175,
+   "source_id": "ao:youtube-mYLWabiSurQ",
+   "source_title": "Exclusive Fortnite Gameplay Impressions",
+   "source_channel": "archive.org mirror",
+   "date": "2026-12-22",
+   "video_id": "pQidpw_g4Uw",
+   "clip_start": 193.0,
+   "clip_dur": 45.0,
+   "title": "This Fortnite horror map is cursed and I love it 💀",
+   "slot": "2026-12-23T01:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_175.mp4",
+    "artifact": "media-cache-2026-12-22",
+    "run_id": "51045894765",
+    "size": 34208992
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 176,
+   "source_id": "BP6w0NoRo-8",
+   "source_title": "FORTNITE BEST PARKOUR DEATHRUN 200+ Free To Use Gameplay No Copyright FOR TIKTOK &amp; YOUTUBE",
+   "source_channel": "Ftug - No Copyright Gameplay",
+   "date": "2026-12-22",
+   "video_id": "jXN16uLo2ZI",
+   "clip_start": 561.0,
+   "clip_dur": 45.0,
+   "title": "POV: This Fortnite map does the grinding for you 💡",
+   "slot": "2026-12-23T07:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_176.mp4",
+    "artifact": "media-cache-2026-12-22",
+    "run_id": "51045894765",
+    "size": 52685818
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
   },
   {
    "n": 19,
@@ -6301,12 +6382,12 @@
  "query_cursor": 8,
  "quota": {
   "date": "2026-12-22",
-  "units_used": 51
+  "units_used": 4851
  },
- "last_run": "2026-12-21",
- "last_run_ts": 1797857666,
+ "last_run": "2026-12-22",
+ "last_run_ts": 1797939332,
  "stats": {
-  "shorts_published": 135,
+  "shorts_published": 138,
   "days_active": 0
  },
  "used_drops": [
@@ -6445,7 +6526,10 @@
    "2026-12-21T07:00:00+02:00",
    "2026-12-21T19:00:00+02:00",
    "2026-12-22T01:00:00+02:00",
-   "2026-12-22T07:00:00+02:00"
+   "2026-12-22T07:00:00+02:00",
+   "2026-12-22T19:00:00+02:00",
+   "2026-12-23T01:00:00+02:00",
+   "2026-12-23T07:00:00+02:00"
   ]
  },
  "bank": {
@@ -7413,99 +7497,6 @@
     "clip_dur": 45.0
    },
    {
-    "slot": "2026-12-16T18:00:00+02:00",
-    "file": "short_20261216_1800.mp4",
-    "n": 174,
-    "meta": {
-     "title": "Insane: The best Fortnite map never gets boring 🎮",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 174
-    },
-    "source_id": "E6fvLlpZvMY",
-    "source_title": "Fortnite SEASON 3 is HERE!",
-    "source_channel": "SypherPK",
-    "clip_start": 291.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-17T00:00:00+02:00",
-    "file": "short_20261217_0000.mp4",
-    "n": 175,
-    "meta": {
-     "title": "This Fortnite horror map is cursed and I love it 💀",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 175
-    },
-    "source_id": "ao:youtube-mYLWabiSurQ",
-    "source_title": "Exclusive Fortnite Gameplay Impressions",
-    "source_channel": "archive.org mirror",
-    "clip_start": 193.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-17T06:00:00+02:00",
-    "file": "short_20261217_0600.mp4",
-    "n": 176,
-    "meta": {
-     "title": "POV: This Fortnite map does the grinding for you 💡",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 176
-    },
-    "source_id": "BP6w0NoRo-8",
-    "source_title": "FORTNITE BEST PARKOUR DEATHRUN 200+ Free To Use Gameplay No Copyright FOR TIKTOK &amp; YOUTUBE",
-    "source_channel": "Ftug - No Copyright Gameplay",
-    "clip_start": 561.0,
-    "clip_dur": 45.0
-   },
-   {
     "slot": "2026-12-17T12:00:00+02:00",
     "file": "short_20261217_1200.mp4",
     "n": 177,
@@ -8158,9 +8149,6 @@
    156,
    157,
    158,
-   174,
-   175,
-   176,
    177,
    178,
    179,
