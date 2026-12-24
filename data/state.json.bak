@@ -3753,6 +3753,87 @@
    "giveaway_comment": "2026-12-24T06:04:36+00:00"
   },
   {
+   "n": 179,
+   "source_id": "HcGs1nmQ46E",
+   "source_title": "Fortnite Deathrun Parkour Gameplay 4K &amp; 60FPS | No Commentary | No Copyright Gameplay | V1",
+   "source_channel": "Tropical Rain Moments",
+   "date": "2026-12-24",
+   "video_id": "1XS-_6RaH5w",
+   "clip_start": 240.0,
+   "clip_dur": 45.0,
+   "title": "This forgotten Fortnite map should be BANNED 🚫",
+   "slot": "2026-12-24T19:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_179.mp4",
+    "artifact": "media-cache-2026-12-24",
+    "run_id": "51582610230",
+    "size": 2771737
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 180,
+   "source_id": "X0ZWI344F2o",
+   "source_title": "Fortnite *SEASON 2* Is Here! (New Map, Mythics, Bosses)",
+   "source_channel": "TG Plays",
+   "date": "2026-12-24",
+   "video_id": "Eh6cDnhS11M",
+   "clip_start": 344.0,
+   "clip_dur": 54.0,
+   "title": "This Fortnite horror map does the grinding for you 💡",
+   "slot": "2026-12-25T01:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_180.mp4",
+    "artifact": "media-cache-2026-12-24",
+    "run_id": "51582610230",
+    "size": 58456301
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
+   "n": 181,
+   "source_id": "tX1lE1Dj87k",
+   "source_title": "WARNING JUMPSCARES ! | CRAZY NURSE Fortnite Horror Map (Full Walkthrough)",
+   "source_channel": "OnlyKrysis",
+   "date": "2026-12-24",
+   "video_id": "-yyOAUYHG8g",
+   "clip_start": 311.0,
+   "clip_dur": 45.0,
+   "title": "Insane: This Fortnite horror map should be BANNED 🚫",
+   "slot": "2026-12-25T07:00:00+02:00",
+   "banked": true,
+   "media": {
+    "file": "short_181.mp4",
+    "artifact": "media-cache-2026-12-24",
+    "run_id": "51582610230",
+    "size": 19528337
+   },
+   "crosspost": {
+    "ig": {
+     "status": "pending"
+    },
+    "fb": {
+     "status": "pending"
+    }
+   }
+  },
+  {
    "n": 19,
    "source_id": "GFOhf9wFzQ8",
    "source_title": "I Made a Battle Royale in Fortnite Creative - Part 2",
@@ -6577,12 +6658,12 @@
  "query_cursor": 8,
  "quota": {
   "date": "2026-12-24",
-  "units_used": 51
+  "units_used": 4851
  },
- "last_run": "2026-12-23",
- "last_run_ts": 1798027916,
+ "last_run": "2026-12-24",
+ "last_run_ts": 1798114828,
  "stats": {
-  "shorts_published": 141,
+  "shorts_published": 144,
   "days_active": 0
  },
  "used_drops": [
@@ -6727,7 +6808,10 @@
    "2026-12-23T07:00:00+02:00",
    "2026-12-23T19:00:00+02:00",
    "2026-12-24T01:00:00+02:00",
-   "2026-12-24T07:00:00+02:00"
+   "2026-12-24T07:00:00+02:00",
+   "2026-12-24T19:00:00+02:00",
+   "2026-12-25T01:00:00+02:00",
+   "2026-12-25T07:00:00+02:00"
   ]
  },
  "bank": {
@@ -7695,99 +7779,6 @@
     "clip_dur": 45.0
    },
    {
-    "slot": "2026-12-18T00:00:00+02:00",
-    "file": "short_20261218_0000.mp4",
-    "n": 179,
-    "meta": {
-     "title": "This forgotten Fortnite map should be BANNED 🚫",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 179
-    },
-    "source_id": "HcGs1nmQ46E",
-    "source_title": "Fortnite Deathrun Parkour Gameplay 4K &amp; 60FPS | No Commentary | No Copyright Gameplay | V1",
-    "source_channel": "Tropical Rain Moments",
-    "clip_start": 240.0,
-    "clip_dur": 45.0
-   },
-   {
-    "slot": "2026-12-18T06:00:00+02:00",
-    "file": "short_20261218_0600.mp4",
-    "n": 180,
-    "meta": {
-     "title": "This Fortnite horror map does the grinding for you 💡",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 180
-    },
-    "source_id": "X0ZWI344F2o",
-    "source_title": "Fortnite *SEASON 2* Is Here! (New Map, Mythics, Bosses)",
-    "source_channel": "TG Plays",
-    "clip_start": 344.0,
-    "clip_dur": 54.0
-   },
-   {
-    "slot": "2026-12-18T12:00:00+02:00",
-    "file": "short_20261218_1200.mp4",
-    "n": 181,
-    "meta": {
-     "title": "Insane: This Fortnite horror map should be BANNED 🚫",
-     "description": "🗺️ MAP CODE: 7992-0068-2838\n🛒 CREATOR CODE: H15 — use it in the Fortnite item shop and support the channel!\n\nHow to play: Fortnite → search → enter the map code above. 🎮\n\nWATCH EVERYWHERE:\n📸 Instagram: https://www.instagram.com/h15master/\n📱 Facebook: https://www.facebook.com/131825308398327\n\n🎵 TIKTOK: https://www.tiktok.com/@h15master\n\n#fortnite #fortnitemap #fortnitecreative #fortniteclips #uefn #mapcode #shorts",
-     "tags": [
-      "fortnite",
-      "fortnite creative",
-      "fortnite map",
-      "map code",
-      "fortnite clips",
-      "creative map",
-      "uefn",
-      "fortnite gameplay",
-      "fortnite shorts",
-      "map gameplay",
-      "fortnite xp map",
-      "free skins",
-      "level up fast",
-      "fortnite battle pass"
-     ],
-     "n": 181
-    },
-    "source_id": "tX1lE1Dj87k",
-    "source_title": "WARNING JUMPSCARES ! | CRAZY NURSE Fortnite Horror Map (Full Walkthrough)",
-    "source_channel": "OnlyKrysis",
-    "clip_start": 311.0,
-    "clip_dur": 45.0
-   },
-   {
     "slot": "2026-12-18T18:00:00+02:00",
     "file": "short_20261218_1800.mp4",
     "n": 182,
@@ -8254,9 +8245,6 @@
    156,
    157,
    158,
-   179,
-   180,
-   181,
    182,
    183,
    184,
