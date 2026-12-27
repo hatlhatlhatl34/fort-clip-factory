@@ -4680,11 +4680,28 @@
    },
    "crosspost": {
     "ig": {
-     "status": "pending"
+     "status": "done",
+     "media_id": "17943788559123031",
+     "ts": 1798397925,
+     "attempts": 1,
+     "permalink": "https://www.instagram.com/reel/Dhdn-3qvqv7/"
     },
     "fb": {
-     "status": "pending"
-    }
+     "status": "done",
+     "media_id": "1906377863717104",
+     "ts": 1798397935,
+     "attempts": 1,
+     "permalink": "https://www.facebook.com/reel/1906377863717104/"
+    },
+    "tiktok": {
+     "status": "done",
+     "publish_id": "v_pub_file~v2-1.7724059626483959809",
+     "error": "upload in flight — re-check before re-post",
+     "ts": 1798397963,
+     "media_id": "v_pub_file~v2-1.7724059626483959809",
+     "attempts": 1
+    },
+    "yt_links": true
    },
    "verified": "2026-12-27T17:19:47+00:00",
    "giveaway_comment": "2026-12-27T17:19:47+00:00"
@@ -7121,7 +7138,7 @@
  "query_cursor": 8,
  "quota": {
   "date": "2026-12-27",
-  "units_used": 6451
+  "units_used": 6502
  },
  "last_run": "2026-12-27",
  "last_run_ts": 1798361616,
