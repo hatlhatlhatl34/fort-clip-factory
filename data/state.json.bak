@@ -4947,10 +4947,12 @@
    },
    "crosspost": {
     "ig": {
-     "status": "failed",
-     "attempts": 2,
+     "status": "done",
+     "attempts": 3,
      "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-     "ts": 1798731125
+     "ts": 1798754341,
+     "media_id": "18422206003090117",
+     "permalink": "https://www.instagram.com/reel/DhoPyQEyL5u/"
     },
     "fb": {
      "status": "done",
