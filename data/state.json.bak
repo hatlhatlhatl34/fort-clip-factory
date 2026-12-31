@@ -4948,9 +4948,9 @@
    "crosspost": {
     "ig": {
      "status": "failed",
-     "attempts": 1,
+     "attempts": 2,
      "error": "rupload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-     "ts": 1798700090
+     "ts": 1798731125
     },
     "fb": {
      "status": "done",
